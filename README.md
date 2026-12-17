@@ -3,6 +3,13 @@
 Проєкт автоматиує тестування вебзастосунку The Internet через Playwright.
 Номер варіанта: **10 — автоматичне визначення нестабільних (flaky) тестів**.
 
+## Посилання
+
+- Репозиторій: https://github.com/IWG17DV/qa-automation-lab9
+- GitHub Actions: https://github.com/IWG17DV/qa-automation-lab9/actions
+- Успішний прогін № 50103483156:
+  https://github.com/IWG17DV/qa-automation-lab9/actions/runs/50103483156
+
 ## Docker
 
 Docker-образ збирається на офіційній версії Playwright, що точно відповідає
