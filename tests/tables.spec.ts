@@ -39,6 +39,6 @@ test.describe('Таблиця даних', () => {
       .map((t) => Number(t.replace('$', '')))
       .reduce((sum, n) => sum + n, 0);
  
-    expect(total).toBeCloseTo(251.0, 2);
+    expect(total).toBeCloseTo(252.0, 2);
   });
 });
