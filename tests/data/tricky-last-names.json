@@ -1,0 +1,17 @@
+[
+  { "value": "O'Neil", "reason": "ASCII apostrophe" },
+  { "value": "O’Neil", "reason": "curly apostrophe" },
+  { "value": "OʼNeil", "reason": "modifier-letter apostrophe" },
+  { "value": "Anne-Marie", "reason": "single hyphen" },
+  { "value": "Jean--Luc", "reason": "consecutive hyphens" },
+  { "value": "-Leading", "reason": "leading hyphen" },
+  { "value": "Trailing-", "reason": "trailing hyphen" },
+  { "value": " Van Buren ", "reason": "leading and trailing spaces" },
+  { "value": "De la Cruz", "reason": "embedded spaces" },
+  { "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA", "reason": "80-character value" },
+  { "value": "Smith42", "reason": "embedded digits" },
+  { "value": "Smile😀", "reason": "emoji" },
+  { "value": "", "reason": "empty value" },
+  { "value": "   ", "reason": "whitespace-only value" },
+  { "value": "Łucja Żółć", "reason": "non-ASCII letters" }
+]
